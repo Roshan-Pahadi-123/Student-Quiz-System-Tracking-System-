@@ -1,0 +1,110 @@
+:root {
+  --theme: #174ed5;
+  --theme-hover: color-mix(in srgb, var(--theme) 65%, #000);
+  --theme-dark: color-mix(in srgb, var(--theme) 35%, #000);
+  --theme-light: color-mix(in srgb, var(--theme) 8%, #fff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--theme-light);
+  color: #102650;
+}
+
+nav {
+  background: var(--theme-dark);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav h2 {
+  margin: 0;
+  font-size: 21px;
+  color: #ffd33d;
+}
+
+nav .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd33d;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 25px #10265015;
+  animation: appear .5s ease;
+}
+
+h1, h2 {
+  color: #102650;
+}
+
+.btn, button {
+  display: inline-block;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 22px;
+  background: var(--theme);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover, button:hover {
+  opacity: .88;
+}
+
+.gold {
+  background: #ffd33d;
+  color: var(--theme-dark);
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #b5c9ed;
+  border-radius: 9px;
+  margin: 8px 0 16px;
+  font-size: 16px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  nav { justify-content: center; }
+  .container { padding: 12px; margin: 15px auto; }
+  .card { padding: 20px; }
+}

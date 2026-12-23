@@ -1,0 +1,210 @@
+body.home-page {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: var(--theme-dark);
+  color: white;
+}
+
+.home-page #navbar {
+  max-width: 1100px;
+  margin: 18px auto 0;
+  padding: 0 12px;
+}
+
+.home-page nav {
+  background: var(--theme-dark);
+  border: 1px solid #6e9fe6;
+  border-bottom: 0;
+  border-radius: 16px 16px 0 0;
+  padding: 16px 5%;
+}
+
+.home-page nav h2 {
+  color: #fff;
+}
+
+.home-page nav a {
+  color: #fff;
+}
+
+.home-page nav a:hover,
+.home-page nav a.active {
+  color: #ffd43b;
+  border-bottom: 2px solid #ffd43b;
+  padding-bottom: 6px;
+}
+
+.home-container {
+  max-width: 1076px;
+  margin: 0 auto 18px;
+  overflow: hidden;
+  border: 1px solid #6e9fe6;
+  border-top: 0;
+  border-radius: 0 0 16px 16px;
+  background: var(--theme-dark);
+}
+
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 45px 7%;
+  background:
+    radial-gradient(
+      ellipse at 75% 45%,
+      var(--theme) 0%,
+      var(--theme-hover) 30%,
+      transparent 60%
+    ),
+    linear-gradient(120deg, var(--theme-dark), var(--theme-hover) 65%, var(--theme-dark));
+}
+
+/* Decorative blue and gold waves */
+.home-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -10%;
+  right: -10%;
+  bottom: -85px;
+  height: 145px;
+  border-radius: 50% 55% 0 0;
+  background: var(--theme);
+  border-top: 9px solid #ffcb31;
+  transform: rotate(-4deg);
+}
+
+.hero-content {
+  flex: 1;
+  z-index: 1;
+}
+
+.hero-label {
+  display: inline-block;
+  color: #ffe17a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hero-content h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.02;
+}
+
+.hero-content h1 span {
+  color: #ffd32f;
+}
+
+.hero-content p {
+  font-size: clamp(17px, 2.2vw, 23px);
+  line-height: 1.5;
+  margin: 20px 0 25px;
+  color: #fff;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.start-btn,
+.leader-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.start-btn {
+  border: 0;
+  color: var(--theme-dark);
+  background: #ffd32f;
+}
+
+.leader-btn {
+  color: white;
+  background: var(--theme-dark);
+  border: 2px solid #dceaff;
+}
+
+.start-btn:hover,
+.leader-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px #0005;
+}
+
+.hero-art {
+  flex: 1;
+  max-width: 420px;
+  animation: floatArt 3s ease-in-out infinite;
+}
+
+.hero-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-footer {
+  text-align: center;
+  background: var(--theme-dark);
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+}
+
+@keyframes floatArt {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media (max-width: 650px) {
+  .home-page #navbar {
+    margin-top: 0;
+    padding: 0;
+  }
+
+  .home-container {
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .home-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-art {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-art {
+    animation: none;
+  }
+}

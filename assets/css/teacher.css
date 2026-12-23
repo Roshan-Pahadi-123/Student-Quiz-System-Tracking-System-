@@ -1,0 +1,5 @@
+.narrow { max-width: 420px; margin: auto; }
+label { display: block; font-weight: bold; }
+fieldset { border: 1px solid #b5c9ed; border-radius: 12px; margin: 0 0 16px; padding: 16px; }
+button { margin: 4px; }
+#loginError { color: #b42318; }

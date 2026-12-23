@@ -1,0 +1,29 @@
+.result-card {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.trophy {
+  font-size: 80px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.result-grid div {
+  background: var(--theme-light);
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.result-grid strong {
+  display: block;
+  color: var(--theme);
+  font-size: 26px;
+  margin-top: 8px;
+}
