@@ -28,11 +28,11 @@ CREATE TABLE activity (activity_id INT AUTO_INCREMENT PRIMARY KEY, user_id INT N
  FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE) ENGINE=InnoDB;
 CREATE TABLE settings (name VARCHAR(40) PRIMARY KEY, value VARCHAR(100) NOT NULL) ENGINE=InnoDB;
 
--- Sample data. Every account uses the password: password123
+-- Sample data. Admin and students B-E use password123. The teacher and Student A use the credentials noted below.
 INSERT INTO users (full_name,email,password_hash,role,created_at) VALUES
 ('Admin','admin@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','admin',NOW()),
-('Teacher','teacher@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','teacher',NOW()),
-('Student A','student.a@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','student',NOW()),
+('Teacher','teacher@gmail.com','$2y$12$G61RQbfYQNdTzJGzHnsqnuynirPTTEGzl9ZCNUpI5k5qgGpRPzMGW','teacher',NOW()),
+('Student A','student.a@gmail.com','$2y$12$ICHCJ50XP8PqTS49Or469e0HgSp6eSUyyGiIRZ9XWIpy8FeiEcYq2','student',NOW()),
 ('Student B','student.b@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','student',NOW()),
 ('Student C','student.c@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','student',NOW()),
 ('Student D','student.d@example.com','$2y$10$JgwOb.2g3U93IPM.yZ39H.qmkRCUFVEUy8NWUwjLtmDxfiXsDaaei','student',NOW()),
